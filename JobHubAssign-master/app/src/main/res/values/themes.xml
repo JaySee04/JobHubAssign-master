@@ -1,0 +1,16 @@
+<resources>
+    <!-- Base application theme -->
+    <style name="Base.Theme.JobHub_Assign" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Set a global button style -->
+        <item name="buttonStyle">@style/MyCustomButtonStyle</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <style name="Theme.JobHub_Assign" parent="Base.Theme.JobHub_Assign" />
+
+    <!-- Custom Button Style -->
+    <style name="MyCustomButtonStyle" parent="Widget.Material3.Button">
+        <item name="android:background">@drawable/rounded_button</item>
+        <item name="android:backgroundTint">@null</item>
+    </style>
+</resources>

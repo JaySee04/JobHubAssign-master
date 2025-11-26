@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/first_page">
+
+    <fragment
+        android:id="@+id/first_page"
+        android:name="com.example.jobhub_assign.first_page"
+        android:label="Welcome to JobHub"
+        tools:layout="@layout/fragment_first_page" >
+        <action
+            android:id="@+id/action_first_page_to_login_page2"
+            app:destination="@id/login_page2" />
+        <action
+            android:id="@+id/action_first_page_to_signUp"
+            app:destination="@id/signUp" />
+    </fragment>
+    <fragment
+        android:id="@+id/login_page2"
+        android:name="com.example.jobhub_assign.login_page"
+        android:label="Login"
+        tools:layout="@layout/fragment_login_page" >
+        <action
+            android:id="@+id/action_login_page2_to_forgot_password2"
+            app:destination="@id/forgot_password2" />
+        <action
+            android:id="@+id/action_login_page2_to_DestHome"
+            app:destination="@id/DestHome" />
+    </fragment>
+    <fragment
+        android:id="@+id/signUp"
+        android:name="com.example.jobhub_assign.SignUp"
+        android:label="Sign up"
+        tools:layout="@layout/fragment_sign_up" >
+        <action
+            android:id="@+id/action_signUp_to_signUpEmail"
+            app:destination="@id/signUpEmail" />
+    </fragment>
+    <fragment
+        android:id="@+id/signUpEmail"
+        android:name="com.example.jobhub_assign.SignUpEmail"
+        android:label="Sign up"
+        tools:layout="@layout/fragment_sign_up_email" >
+        <action
+            android:id="@+id/action_signUpEmail_to_login_page2"
+            app:destination="@id/login_page2" />
+    </fragment>
+    <fragment
+        android:id="@+id/forgot_password2"
+        android:name="com.example.jobhub_assign.forgot_password"
+        android:label="Forgot password"
+        tools:layout="@layout/fragment_forgot_password" >
+        <action
+            android:id="@+id/action_forgot_password2_to_login_page2"
+            app:destination="@id/login_page2" />
+    </fragment>
+    <fragment
+        android:id="@+id/email_verification"
+        android:name="com.example.jobhub_assign.email_verification"
+        android:label="Forgot password"
+        tools:layout="@layout/fragment_email_verification" >
+        <action android:id="@+id/action_email_verification_to_resetPassword" />
+    </fragment>
+    <fragment
+        android:id="@+id/resetPassword"
+        android:name="com.example.jobhub_assign.ResetPassword"
+        android:label="Reset password"
+        tools:layout="@layout/fragment_reset_password" >
+        <action
+            android:id="@+id/action_resetPassword_to_login_page2"
+            app:destination="@id/login_page2" />
+    </fragment>
+    <fragment
+        android:id="@+id/DestHome"
+        android:name="com.example.jobhub_assign.HomePage"
+        android:label="Home"
+        tools:layout="@layout/fragment_home_page" >
+        <action
+            android:id="@+id/action_DestHome_to_bookmark"
+            app:destination="@id/bookmark" />
+        <action
+            android:id="@+id/action_DestHome_to_job_search"
+            app:destination="@id/DestSearch" />
+        <action
+            android:id="@+id/action_DestHome_to_job_Details"
+            app:destination="@id/job_Details" />
+        <action
+            android:id="@+id/action_DestHome_to_career_tips"
+            app:destination="@id/career_tips" />
+        <action
+            android:id="@+id/action_DestHome_to_DestForum"
+            app:destination="@id/DestForum" />
+    </fragment>
+    <fragment
+        android:id="@+id/bookmark"
+        android:name="com.example.jobhub_assign.Bookmark"
+        android:label="Bookmark"
+        tools:layout="@layout/fragment_bookmark">
+        <action
+            android:id="@+id/action_bookmark_to_saved_job"
+            app:destination="@id/saved_job" />
+        <action
+            android:id="@+id/action_bookmark_to_saved_resources"
+            app:destination="@id/saved_resources" />
+
+    </fragment>
+    <fragment
+
+        android:id="@+id/DestSearch"
+        android:name="com.example.jobhub_assign.Job_search"
+        android:label="Job search"
+        tools:layout="@layout/fragment_job_search" />
+    <fragment
+        android:id="@+id/job_Details"
+        android:name="com.example.jobhub_assign.Job_Details"
+        android:label="Job details"
+        tools:layout="@layout/fragment_job__details">
+        <action
+            android:id="@+id/action_job_Details_to_webViewFragment"
+            app:destination="@id/webViewFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/saved_job"
+        android:name="com.example.jobhub_assign.Saved_job"
+        android:label="Saved jobs"
+        tools:layout="@layout/fragment_saved_job" />
+    <fragment
+        android:id="@+id/saved_resources"
+        android:name="com.example.jobhub_assign.Saved_resources"
+        android:label="Saved resources"
+        tools:layout="@layout/fragment_saved_resources" >
+        <action
+            android:id="@+id/action_saved_resources_to_savedCareerTips"
+            app:destination="@id/savedCareerTips" />
+        <action
+            android:id="@+id/action_saved_resources_to_savedSkillBuilding"
+            app:destination="@id/savedSkillBuilding" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/DestForum"
+        android:name="com.example.jobhub_assign.forum"
+        android:label="Forum"
+        tools:layout="@layout/fragment_forum" >
+        <action
+            android:id="@+id/action_DestForum_to_create_post"
+            app:destination="@id/create_post" />
+        <action
+            android:id="@+id/action_DestForum_to_comment"
+            app:destination="@id/comment" />
+    </fragment>
+    <fragment
+        android:id="@+id/create_post"
+        android:name="com.example.jobhub_assign.create_post"
+        android:label="Create a post"
+        tools:layout="@layout/fragment_create_post" >
+        <action
+            android:id="@+id/action_create_post_to_DestForum"
+            app:destination="@id/DestForum" />
+    </fragment>
+    <fragment
+        android:id="@+id/comment"
+        android:name="com.example.jobhub_assign.comment"
+        android:label="Comment  "
+        tools:layout="@layout/fragment_comment" >
+        <action
+            android:id="@+id/action_comment_to_comment"
+            app:destination="@id/comment" />
+        <argument
+            android:name="postId"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/DestProfile"
+        android:name="com.example.jobhub_assign.Profile"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" >
+        <action
+            android:id="@+id/action_DestProfile_to_edit_Profile"
+            app:destination="@id/edit_Profile" />
+        <action
+            android:id="@+id/action_DestProfile_to_setting"
+            app:destination="@id/setting" />
+    </fragment>
+    <fragment
+        android:id="@+id/edit_Profile"
+        android:name="com.example.jobhub_assign.Edit_Profile"
+        android:label="Edit profile"
+        tools:layout="@layout/fragment_edit__profile" />
+    <fragment
+        android:id="@+id/setting"
+        android:name="com.example.jobhub_assign.Setting"
+        android:label="Settings"
+        tools:layout="@layout/fragment_setting">
+        <action
+            android:id="@+id/action_setting_to_helpDesk"
+            app:destination="@id/helpDesk" />
+        <action
+            android:id="@+id/action_setting_to_rate_for_our_app"
+            app:destination="@id/rate_for_our_app" />
+        <action
+            android:id="@+id/action_setting_to_first_page"
+            app:destination="@id/first_page" />
+    </fragment>
+    <fragment
+        android:id="@+id/helpDesk"
+        android:name="com.example.jobhub_assign.HelpDesk"
+        android:label="Help desk"
+        tools:layout="@layout/fragment_help_desk" >
+    <action
+        android:id="@+id/action_help_desk_to_target_fragment"
+        app:destination="@id/helpDesk" />
+    </fragment>
+    <fragment
+        android:id="@+id/rate_for_our_app"
+        android:name="com.example.jobhub_assign.Rate_for_our_app"
+        android:label="Rate for our app"
+        tools:layout="@layout/fragment_rate_for_our_app" >
+        <action
+            android:id="@+id/action_rate_for_our_app_to_other_review"
+            app:destination="@id/other_review" />
+    </fragment>
+    <fragment
+        android:id="@+id/other_review"
+        android:name="com.example.jobhub_assign.Other_review"
+        android:label="Other reviews"
+        tools:layout="@layout/fragment_other_review" />
+    <fragment
+        android:id="@+id/DestResources"
+        android:name="com.example.jobhub_assign.Resource_Page0"
+        android:label="Resource"
+        tools:layout="@layout/fragment_resource__page0">
+        <action
+            android:id="@+id/action_DestResources_to_skill_building"
+            app:destination="@id/skill_building" />
+        <action
+            android:id="@+id/action_DestResources_to_career_tips"
+            app:destination="@id/career_tips" />
+    </fragment>
+    <fragment
+        android:id="@+id/skill_building"
+        android:name="com.example.jobhub_assign.Resource_Page"
+        android:label="Skill Building"
+        tools:layout="@layout/fragment_resource__page"/>
+    <fragment
+        android:id="@+id/career_tips"
+        android:name="com.example.jobhub_assign.Career_tips"
+        android:label="Career Tips"
+        tools:layout="@layout/fragment_career_tips" />
+    <fragment
+        android:id="@+id/savedCareerTips"
+        android:name="com.example.jobhub_assign.SavedCareerTips"
+        android:label="Saved Career TIps"
+        tools:layout="@layout/fragment_saved_career_tips" />
+    <fragment
+        android:id="@+id/savedSkillBuilding"
+        android:name="com.example.jobhub_assign.SavedSkillBuilding"
+        android:label="Saved Skill Building"
+        tools:layout="@layout/fragment_saved_skill_building" />
+    <fragment
+        android:id="@+id/webViewFragment"
+        android:name="com.example.jobhub_assign.WebViewFragment"
+        android:label="Applying Job"
+        tools:layout="@layout/fragment_web_view" />
+</navigation>

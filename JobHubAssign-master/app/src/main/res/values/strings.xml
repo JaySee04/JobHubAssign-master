@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">JobHub_Assign</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="bio">Bio</string>
+    <string name="navigation_drawer_open">Open the drawer layout</string>
+    <string name="navigation_drawer_close">Close the drawer layout</string>
+
+    <string-array name="sort_options">
+        <item>Newest</item>
+        <item>Oldest</item>
+        <item>Most Likes</item>
+        <item>Most Comments</item>
+    </string-array>
+</resources>

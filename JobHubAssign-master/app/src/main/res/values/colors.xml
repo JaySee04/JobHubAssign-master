@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#FFF2CD</color>
+    <color name="brown">#522504</color>
+    <color name="yellow">#947136</color>
+    <color name="teal_700">#018786</color>
+    <color name="gray">#E0E0E0</color>
+    <color name="button_default">#D3D3D3</color>
+    <color name="button_selected">#4CAF50</color>
+    <color name="button_primary">#2196F3</color>
+</resources>
